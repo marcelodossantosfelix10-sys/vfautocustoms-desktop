@@ -1,0 +1,22 @@
+button {
+  background: linear-gradient(90deg, #0066ff, #00ccff);
+  border: none;
+  padding: 12px 18px;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 8px;
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin-bottom: 8px;
+  width: 100%;
+}
